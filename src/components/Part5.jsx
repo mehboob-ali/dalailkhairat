@@ -3,7 +3,6 @@ import React from 'react';
 export default function Part5() {
   return (
     <div className="min-h-screen bg-stone-950 text-stone-900 font-sans p-2 sm:p-6 flex flex-col items-center">
-      {/* Classical Fonts */}
       <style>{`
         @import url('https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,700&family=Cinzel:wght@600;700&family=Scheherazade+New:wght@600;700&display=swap');
         .font-arabic { font-family: 'Amiri', 'Scheherazade New', serif; }
@@ -13,422 +12,422 @@ export default function Part5() {
 
       <main className="w-full flex flex-col items-center gap-10">
 
-        {/* ================= PAGE 40 (Book Page 40): HIZB 1 (MONDAY) ================= */}
+        {/* ================= PAGE 40 ================= */}
         <PageContainer pageNum="40" headerTitle="يَوْمُ الاِثْنَيْنِ / پِير" headerRo="Yaum al-Ithnayn (Monday)">
           <div className="flex-1 flex flex-col justify-around">
             <InterlinearRow
               ar="اَللّٰهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ"
-              ro="Allahumma barik 'ala Muhammadin wa 'ala aali Muhammadin kama barakta"
+              ro="Ae Allah Syedna Muhammad ﷺ par aur aal-e-Syedna Muhammad ﷺ par barkatein nazil farma jaisi barkatein Hazrat Ibrahim Alaihissalam"
             />
             <InterlinearRow
               ar="عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ"
-              ro="'ala Ibraheema wa 'ala aali Ibraheema innaka Hameedun Majeed."
+              ro="aur aal-e-Ibrahim Alaihissalam par nazil farmai theen, beshak Tu sazawaar-e-hamd-o-rif'at hai."
             />
             <InterlinearRow
               ar="اَللّٰهُمَّ وَتَرَحَّمْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا"
-              ro="Allahumma wa tarahham 'ala Muhammadin wa 'ala aali Muhammadin kama"
+              ro="Aur ae Allah Syedna Muhammad ﷺ par aur aal-e-Syedna Muhammad ﷺ par shafqat farma jaisi"
             />
             <InterlinearRow
               ar="تَرَحَّمْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ"
-              ro="tarahhamta 'ala Ibraheema wa 'ala aali Ibraheema innaka"
+              ro="shafqat Hazrat Ibrahim Alaihissalam aur aal-e-Ibrahim Alaihissalam par farmai thi,"
             />
             <InterlinearRow
               ar="حَمِيدٌ مَجِيدٌ"
-              ro="Hameedun Majeed."
+              ro="beshak Tu hamd aur rif'at wala hai."
             />
             <InterlinearRow
               ar="اَللّٰهُمَّ وَتَحَنَّنْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا"
-              ro="Allahumma wa tahannan 'ala Muhammadin wa 'ala aali Muhammadin kama"
+              ro="Ae Allah aur Syedna Muhammad ﷺ par aur aal-e-Syedna Muhammad ﷺ par lutf-o-karam farma"
             />
             <InterlinearRow
               ar="تَحَنَّنْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ"
-              ro="tahannanta 'ala Ibraheema wa 'ala aali Ibraheema innaka"
+              ro="jaisa lutf-o-karam Tu ne Hazrat Ibrahim Alaihissalam aur aal-e-Ibrahim Alaihissalam par farmaya tha,"
             />
             <InterlinearRow
               ar="حَمِيدٌ مَجِيدٌ"
-              ro="Hameedun Majeed."
+              ro="beshak Tu hamd aur shaan wala hai."
             />
             <InterlinearRow
               ar="اَللّٰهُمَّ وَسَلِّمْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا"
-              ro="Allahumma wa sallim 'ala Muhammadin wa 'ala aali Muhammadin kama"
+              ro="Aur ae Allah Syedna Muhammad ﷺ par aur aal-e-Syedna Muhammad ﷺ par salamati bhej"
             />
           </div>
         </PageContainer>
 
-        {/* ================= PAGE 41 (Book Page 41): HIZB 1 (MONDAY) ================= */}
+        {/* ================= PAGE 41 ================= */}
         <PageContainer pageNum="41" headerTitle="يَوْمُ الاِثْنَيْنِ / پِير" headerRo="Yaum al-Ithnayn (Monday)">
           <div className="flex-1 flex flex-col justify-around">
             <InterlinearRow
               ar="سَلَّمْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ إِنَّكَ"
-              ro="sallamta 'ala Ibraheema wa 'ala aali Ibraheema innaka"
+              ro="jaisi salamati Tu ne Hazrat Ibrahim Alaihissalam par aur aal-e-Ibrahim Alaihissalam par bheji thi,"
             />
             <InterlinearRow
               ar="حَمِيدٌ مَجِيدٌ"
-              ro="Hameedun Majeed."
+              ro="beshak Tu hamd aur buzurgi ka mustahiq hai."
             />
             <InterlinearRow
               ar="اَللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ وَارْحَمْ"
-              ro="Allahumma salli 'ala Muhammadin wa 'ala aali Muhammadin warham"
+              ro="Ae Allah Syedna Muhammad ﷺ par aur aal-e-Syedna Muhammad ﷺ par rehmatein nazil farma aur Muhammad ﷺ par"
             />
             <InterlinearRow
               ar="مُحَمَّدًا وَآلَ مُحَمَّدٍ وَبَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ"
-              ro="Muhammadan wa aala Muhammadin wa barik 'ala Muhammadin wa 'ala aali Muhammadin"
+              ro="aur aal-e-Muhammad ﷺ par reham farma aur Muhammad ﷺ par aur aal-e-Muhammad ﷺ par barkatein nazil farma"
             />
             <InterlinearRow
               ar="كَمَا صَلَّيْتَ وَرَحِمْتَ وَبَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى"
-              ro="kama sallayta wa rahimta wa barakta 'ala Ibraheema wa 'ala"
+              ro="jaisi rehmatein, reham aur barkatein Hazrat Ibrahim Alaihissalam par aur aal-e-Ibrahim Alaihissalam"
             />
             <InterlinearRow
               ar="آلِ إِبْرَاهِيمَ فِي الْعَالَمِينَ إِنَّكَ حَمِيدٌ مَجِيدٌ"
-              ro="aali Ibraheema fil-'alameena innaka Hameedun Majeed."
+              ro="par tamaam jahanon mein nazil farmai theen, beshak Tujh hi ko sana-o-buzurgi shayan hai."
             />
             <InterlinearRow
               ar="اَللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ النَّبِيِّ وَأَزْوَاجِهِ أُمَّهَاتِ"
-              ro="Allahumma salli 'ala Muhammadinin-Nabiyyi wa azwajihi ummahatil-"
+              ro="Ae Allah Syedna Muhammad ﷺ par jo Tere nabi hain aur un ki biwiyon par jo momineen ki mayein hain"
             />
             <InterlinearRow
               ar="الْمُؤْمِنِينَ وَذُرِّيَّتِهِ وَأَهْلِ بَيْتِهِ كَمَا صَلَّيْتَ عَلَى"
-              ro="mu'mineena wa dhurriyyatihi wa ahli baytihi kama sallayta 'ala"
+              ro="aur un ki aulad par aur un ke ghar walon par rehmatein nazil farma jaisi rehmatein Tu ne Ibrahim Alaihissalam par"
             />
             <InterlinearRow
               ar="إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ"
-              ro="Ibraheema innaka Hameedun Majeed."
+              ro="nazil farmai theen, beshak Tu hi mustahiq-e-sana-o-buzurgi hai."
             />
           </div>
         </PageContainer>
 
-        {/* ================= PAGE 42 (Book Page 42): HIZB 1 (MONDAY) ================= */}
+        {/* ================= PAGE 42 ================= */}
         <PageContainer pageNum="42" headerTitle="يَوْمُ الاِثْنَيْنِ / پِير" headerRo="Yaum al-Ithnayn (Monday)">
           <div className="flex-1 flex flex-col justify-around">
             <InterlinearRow
               ar="اَللّٰهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ"
-              ro="Allahumma barik 'ala Muhammadin wa 'ala aali Muhammadin"
+              ro="Ae Allah Syedna Muhammad ﷺ par aur aal-e-Muhammad ﷺ par barkatein nazil farma"
             />
             <InterlinearRow
               ar="كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ"
-              ro="kama barakta 'ala Ibraheema innaka Hameedun Majeed."
+              ro="jaisi barkatein Tu ne aal-e-Ibrahim Alaihissalam par nazil farmai theen, beshak Tu hi mustahiq-e-sana-o-buzurgi hai."
             />
             <InterlinearRow
               ar="اَللّٰهُمَّ دَاحِيَ الْمَدْحُوَّاتِ وَبَارِئَ الْمَسْمُوكَاتِ وَجَبَّارَ"
-              ro="Allahumma dahiyal-madhuwwati wa bari'al-masmookati wa jabbara"
+              ro="Ae Allah ae zameen ke farsh ko bichhane wale aur oonche aasmanon ke banane wale aur quloob ko"
             />
             <InterlinearRow
               ar="الْقُلُوبِ عَلَى فِطْرَتِهَا شَقِيِّهَا وَسَعِيدِهَا اجْعَلْ"
-              ro="al-quloobi 'ala fitratiha shaqiyyeeha wa sa'eediha ij'al"
+              ro="un ki sarisht par majboor karne wale chahe woh badkaar hon ya nekokaar hon, apni sharaf wali rehmatein"
             />
             <InterlinearRow
               ar="شَرَائِفَ صَلَوَاتِكَ وَنَوَامِيَ بَرَكَاتِكَ وَرَأْفَةَ تَحَنُّنِكَ"
-              ro="shara'ifa salawatika wa nawamiya barakatika wa ra'fata tahannunika"
+              ro="aur taraqqi-ameez barkatein aur kamaal-e-shafqat Syedna Muhammad ﷺ par nazil farma jo Tere bande aur"
             />
             <InterlinearRow
               ar="عَلَى مُحَمَّدٍ عَبْدِكَ وَرَسُولِكَ الْفَاتِحِ لِمَا أُغْلِقَ"
-              ro="'ala Muhammadin 'abdika wa rasoolikal-fatihi lima ughliqa"
+              ro="Tere paighambar hain, jin na'maton ka darwaza band tha un ke kholne wale hain"
             />
             <InterlinearRow
               ar="وَالْخَاتِمِ لِمَا سَبَقَ وَالْمُعْلِنِ الْحَقَّ بِالْحَقِّ وَالدَّامِغِ"
-              ro="wal-khatimi lima sabaqa wal-mu'linil-haqqa bil-haqqi wad-damighi"
+              ro="aur silsila-e-sabiqa ke khatam karne wale hain aur haqq ka bazari'a-e-haqq ailaan karne wale hain aur baatil"
             />
             <InterlinearRow
               ar="لِجَيْشَاتِ الْأَبَاطِيلِ كَمَا حُمِّلَ فَاضْطَلَعَ بِأَمْرِكَ"
-              ro="lijayshatil-abateeli kama hummila fadtala'a bi-amrika"
+              ro="ke lashkaron ke kuchalne wale hain, Tere hukm ki tameel mein jitna bhi baar un par dala gaya pas us ko"
             />
             <InterlinearRow
               ar="بِطَاعَتِكَ مُسْتَوْفِزًا فِي مَرْضَاتِكَ وَاعِيًا لِوَحْيِكَ"
-              ro="bita'atika mustawfizan fee mardatika wa'iyan li-wahyika"
+              ro="quwwat ke sath utha liya, Teri khushnoodi mein musta'id aur Teri wahi ke hafiz"
             />
           </div>
         </PageContainer>
 
-        {/* ================= PAGE 43 (Book Page 43): HIZB 1 (MONDAY) ================= */}
+        {/* ================= PAGE 43 ================= */}
         <PageContainer pageNum="43" headerTitle="يَوْمُ الاِثْنَيْنِ / پِير" headerRo="Yaum al-Ithnayn (Monday)">
           <div className="flex-1 flex flex-col justify-around">
             <InterlinearRow
               ar="حَافِظًا لِعَهْدِكَ مَاضِيًا عَلَى نَفَاذِ أَمْرِكَ حَتَّى أَوْرَى"
-              ro="hafizan li'ahdika madiyan 'ala nafadhi amrika hatta awra"
+              ro="aur Tere ehd-o-payman ke muhafiz aur Tere nifaz-e-hukm par aamil ban kar yahan tak keh us noor lene"
             />
             <InterlinearRow
               ar="قَبَسًا لِقَابِسٍ آلَاءُ اللهِ تَصِلُ بِأَهْلِهِ أَسْبَابَهُ بِهِ"
-              ro="qabasan li-qabisin ala'ul-Lahi tasilu bi-ahlihi asbabahu bihi"
+              ro="wale ke liye mash'al sulga di jis ki qabiliyyat wale ko afzaal-e-Ilahiyyah us ke asbaab tak pahuncha dete hain,"
             />
             <InterlinearRow
               ar="هُدِيَتِ الْقُلُوبُ بَعْدَ خَوْضَاتِ الْفِتَنِ وَالْإِثْمِ"
-              ro="hudiyatil-quloobu ba'da khawdatil-fitani wal-ithmi"
+              ro="un ke zariye dilon ko fitnon aur gunahon mein doob jaane ke baad hidayat naseeb hui aur"
             />
             <InterlinearRow
               ar="وَأَبْهَجَ مُوْضِحَاتِ الْأَعْلَامِ وَنَائِرَاتِ الْأَحْكَامِ"
-              ro="wa abhaja moodihatil-a'lami wa na'iratil-ahkami"
+              ro="us ne wazeh ailaanaat aur chamakte hue ahkaam aur anwaar-e-Islam ko khush-manzar bana diya, pas"
             />
             <InterlinearRow
               ar="وَمُنِيرَاتِ الْإِسْلَامِ فَهُوَ أَمِينُكَ الْمَأْمُونُ وَخَازِنُ"
-              ro="wa muneeratil-islami fahuwa ameenukal-ma'moonu wa khazinu"
+              ro="woh Tere qabil-e-itminan ameen hain aur Tere ilm-e-mastoor ke khazanchi hain aur baroz-e-jaza"
             />
             <InterlinearRow
               ar="عِلْمِكَ الْمَخْزُونِ وَشَهِيدُكَ يَوْمَ الدِّينِ وَبَعِيثُكَ"
-              ro="'ilmikal-makhzooni wa shaheeduka yawmad-deeni wa ba'eethuka"
+              ro="Tere gawah hain aur Teri na'mat bana kar bheje hue hain aur Tere barhaqq rasool hain,"
             />
             <InterlinearRow
               ar="نِعْمَةً وَرَسُولُكَ بِالْحَقِّ رَحْمَةً اَللَّهُمَّ افْسَحْ لَهُ فِي"
-              ro="ni'matan wa rasooluka bil-haqqi rahmatan, Allahummafsah lahu fee"
+              ro="mujassam rehmat hain, ae Allah un ko apni bihisht mein nihayat wasee' jagah ata farma"
             />
             <InterlinearRow
               ar="عَدْنِكَ وَاجْزِهِ مُضَاعَفَاتِ الْخَيْرِ مِنْ فَضْلِكَ"
-              ro="'adnika wajzihi muda'afatil-khayri min fadlika"
+              ro="aur un ko apne fazl se ad'aaf-e-muda'af behtareen sila ata farma jo un ke liye mubarak hon,"
             />
             <InterlinearRow
               ar="مُهَنَّآتٍ لَهُ غَيْرَ مُكَدَّرَاتٍ مِنْ فَوْزِ ثَوَابِكَ الْمَحْلُولِ"
-              ro="muhanna'atin lahu ghayra mukaddaratin min fawzi thawabikal-mahlooli"
+              ro="jis mein naam ko bhi kudoorat na ho ya'ni apne sar-ba-mohar thawab aur mukarrar ata-e-katheer"
             />
           </div>
         </PageContainer>
 
-        {/* ================= PAGE 44 (Book Page 44): HIZB 1 (MONDAY) ================= */}
+        {/* ================= PAGE 44 ================= */}
         <PageContainer pageNum="44" headerTitle="يَوْمُ الاِثْنَيْنِ / پِير" headerRo="Yaum al-Ithnayn (Monday)">
           <div className="flex-1 flex flex-col justify-around">
             <InterlinearRow
               ar="وَجَزِيلِ عَطَائِكَ الْمَعْلُولِ اَللَّهُمَّ أَعْلِ عَلَى بِنَاءِ"
-              ro="wa jazeeli 'ata'ikal-ma'looli, Allahumma a'li 'ala bina'in-"
+              ro="se mustafeed farma, ae Allah sab logon ki ta'meer se un ki ta'meer ko"
             />
             <InterlinearRow
               ar="النَّاسِ بِنَاءَهُ وَأَكْرِمْ مَثْوَاهُ لَدَيْكَ وَنُزُلَهُ وَأَتْمِمْ لَهُ"
-              ro="nasi bina'ahu wa akrim mathwahu ladayka wa nuzulahu wa atmim lahu"
+              ro="buland farma aur un ki apne paas qiyamgah aur mehmani ko nafees bana aur un ka"
             />
             <InterlinearRow
               ar="نُورَهُ وَاجْزِهِ مِنِ ابْتِعَاثِكَ لَهُ مَقْبُولَ الشَّهَادَةِ"
-              ro="noorahu wajzihi minibti'athika lahu maqboolash-shahadati"
+              ro="noor kaamil farma aur un ko baroz-e-qiyamat yeh sila de keh un ko maqbool"
             />
             <InterlinearRow
               ar="وَمَرْضِيَّ الْمَقَالَةِ ذَا مَنْطِقٍ عَدْلٍ وَخُطَّةٍ فَصْلٍ"
-              ro="wa mardiyyal-maqalati dha mantiqin 'adlin wa khuttatin faslin"
+              ro="gawahi wala aur pasandeeda qawl wala aur munsifana guftaar wala aur faisla-kun khaslat"
             />
             <InterlinearRow
               ar="وَبُرْهَانٍ عَظِيمٍ"
-              ro="wa burhanin 'azeem."
+              ro="aur zabardast daleel wala bana kar utha."
             />
             <InterlinearRow
               ar="إِنَّ اللهَ وَمَلَائِكَتَهُ يُصَلُّونَ عَلَى النَّبِيِّ ۚ يَا أَيُّهَا الَّذِينَ"
-              ro="Inna Allaha wa mala'ikatahu yusalloona 'alan-Nabiyyi, ya ayyuhalladheena"
+              ro="(Tu farmata hai) beshak Allah aur Us ke farishte is Nabi par salat bhejte hain,"
             />
             <InterlinearRow
               ar="آمَنُوا صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا"
-              ro="aamanoo salloo 'alayhi wa sallimoo tasleema."
+              ro="ae iman walo tum bhi un par khoob salat-o-salam bhejo."
             />
             <InterlinearRow
               ar="لَبَّيْكَ اللَّهُمَّ رَبِّي وَسَعْدَيْكَ صَلَوَاتُ اللهِ الْبَرِّ"
-              ro="Labbayk-Allahumma Rabbi wa sa'dayka salawatul-Lahir-Rabbil-Barri"
+              ro="(Lihaza main tameel ke liye) hazir hoon ae Allah, kaamil kamyabiyan Teri taraf se hain, be-shumar rehmatein hon"
             />
             <InterlinearRow
               ar="الرَّحِيمِ وَالْمَلَائِكَةِ الْمُقَرَّبِينَ وَالنَّبِيِّينَ"
-              ro="ar-Raheemi wal-mala'ikatil-muqarrabeena wan-nabiyyeena"
+              ro="Allah ki taraf se jo mohsin-o-meherban hai aur muqarrab farishton ki taraf se aur nabiyon ki taraf se"
             />
           </div>
         </PageContainer>
 
-        {/* ================= PAGE 45 (Book Page 45): HIZB 1 (MONDAY) ================= */}
+        {/* ================= PAGE 45 ================= */}
         <PageContainer pageNum="45" headerTitle="يَوْمُ الاِثْنَيْنِ / پِير" headerRo="Yaum al-Ithnayn (Monday)">
           <div className="flex-1 flex flex-col justify-around">
             <InterlinearRow
               ar="وَالصِّدِّيقِينَ وَالشُّهَدَاءِ وَالصَّالِحِينَ وَمَا سَبَّحَ لَكَ"
-              ro="was-siddeeqeena wash-shuhada'i was-saliheena wa ma sabbaha laka"
+              ro="aur siddeeqeen ki taraf se aur shuhada-o-saliheen ki taraf se aur har us cheez ki taraf se"
             />
             <InterlinearRow
               ar="مِنْ شَيْءٍ يَا رَبَّ الْعَالَمِينَ عَلَى سَيِّدِنَا مُحَمَّدِ بْنِ"
-              ro="min shay'in ya Rabbal-'Aalameena 'ala Sayyidina Muhammadibni"
+              ro="jo Teri tasbeeh padhti hai, ae Parwardigaar-e-Aalam Syedna Muhammad ﷺ bin Abdullah par"
             />
             <InterlinearRow
               ar="عَبْدِ اللهِ خَاتَمِ النَّبِيِّينَ وَسَيِّدِ الْمُرْسَلِينَ وَإِمَامِ"
-              ro="'Abdillahi Khatamin-Nabiyyeena wa Sayyidil-Mursaleena wa Imamil-"
+              ro="jo nabiyon ke silsile ko khatam karne wale aur paighambaron ke sardar aur parhezgaron ke"
             />
             <InterlinearRow
               ar="الْمُتَّقِينَ وَرَسُولِ رَبِّ الْعَالَمِينَ الشَّاهِدِ الْبَشِيرِ"
-              ro="Muttaqeena wa Rasooli Rabbil-'Aalameena ash-Shahidil-Basheeri"
+              ro="peshwa aur Parwardigaar-e-Aalam ke rasool hain, gawah hain, basharat dene wale hain,"
             />
             <InterlinearRow
               ar="الدَّاعِي إِلَيْكَ بِإِذْنِكَ السِّرَاجِ الْمُنِيرِ وَعَلَيْهِ"
-              ro="ad-Da'ee ilayka bi-idhnika as-Sirajil-Muneeri wa 'alayhi"
+              ro="Teri ijazat se Teri taraf bulane wale hain, roshan chiragh hain aur"
             />
             <InterlinearRow
               ar="السَّلَامُ اَللَّهُمَّ اجْعَلْ صَلَوَاتِكَ وَبَرَكَاتِكَ"
-              ro="as-Salamu, Allahummaj'al salawatika wa barakatika"
+              ro="un par salam ho! Ae Allah apni rehmatein aur barkatein aur inyatein paighambaron ke sardar,"
             />
             <InterlinearRow
               ar="وَرَحْمَتَكَ عَلَى سَيِّدِ الْمُرْسَلِينَ وَإِمَامِ الْمُتَّقِينَ"
-              ro="wa rahmataka 'ala Sayyidil-Mursaleena wa Imamil-Muttaqeena"
+              ro="parhezgaron ke peshwa aur Khatam-ul-Anbiya Syedna Muhammad ﷺ par nazil farma,"
             />
             <InterlinearRow
               ar="وَخَاتَمِ النَّبِيِّينَ مُحَمَّدٍ عَبْدِكَ وَرَسُولِكَ إِمَامِ"
-              ro="wa Khatamin-Nabiyyeena Muhammadin 'abdika wa rasoolika Imamil-"
+              ro="jo Tere bande aur paighambar hain, har kaar-e-khair ke imam aur har khoobi ke sardar,"
             />
             <InterlinearRow
               ar="الْخَيْرِ وَقَائِدِ الْخَيْرِ وَرَسُولِ الرَّحْمَةِ اَللَّهُمَّ ابْعَثْهُ"
-              ro="Khayri wa Qa'idil-Khayri wa Rasoolir-Rahmati, Allahummab'athhu"
+              ro="aur rehmat wale rasool hain, Ilahi un ko us Maqam-e-Mahmood mein pahuncha"
             />
           </div>
         </PageContainer>
 
-        {/* ================= PAGE 46 (Book Page 46): HIZB 1 (MONDAY) ================= */}
+        {/* ================= PAGE 46 ================= */}
         <PageContainer pageNum="46" headerTitle="يَوْمُ الاِثْنَيْنِ / پِير" headerRo="Yaum al-Ithnayn (Monday)">
           <div className="flex-1 flex flex-col justify-around">
             <InterlinearRow
               ar="مَقَامًا مَحْمُودًا يَغْبِطُهُ فِيهِ الْأَوَّلُونَ وَالْآخِرُونَ"
-              ro="maqamam-mahmooday-yaghbituhu feehil-awwaloona wal-akhiroon."
+              ro="jis ke muta'alliq sab agle aur pichhle un par rashk karein."
             />
             <InterlinearRow
-              ar="اَللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ"
-              ro="Allahumma salli 'ala Muhammadin wa 'ala aali Muhammadin kama sallayta"
+              ar="اَللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ"
+              ro="Ae Allah Syedna Muhammad ﷺ par aur aal-e-Syedna Muhammad ﷺ par rehmat nazil farma jaisi rehmat Tu ne"
             />
             <InterlinearRow
               ar="عَلَى إِبْرَاهِيمَ إِنَّكَ حَمِيدٌ مَجِيدٌ اَللَّهُمَّ بَارِكْ عَلَى"
-              ro="'ala Ibraheema innaka Hameedun Majeed. Allahumma barik 'ala"
+              ro="Hazrat Ibrahim Alaihissalam par nazil farmai thi, beshak Tu sazawaar-e-hamd-o-zeeshan hai, Ilahi Syedna Muhammad ﷺ par"
             />
             <InterlinearRow
               ar="مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ"
-              ro="Muhammadin wa 'ala aali Muhammadin kama barakta 'ala Ibraheema"
+              ro="aur aal-e-Syedna Muhammad ﷺ par barkat nazil farma jaisi barkat Tu ne Hazrat Ibrahim Alaihissalam par nazil"
             />
             <InterlinearRow
               ar="إِنَّكَ حَمِيدٌ مَجِيدٌ"
-              ro="innaka Hameedun Majeed."
+              ro="farmai thi, beshak Tu mustahiq-e-hamd-o-zeeshan hai."
             />
             <InterlinearRow
-              ar="اَللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ وَأَوْلَادِهِ"
-              ro="Allahumma salli 'ala Muhammadin wa 'ala aalihi wa ashabihi wa awladihi"
+              ar="اَللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِهِ وَأَصْحَابِهِ وَأَوْلَادِهِ"
+              ro="Ilahi Syedna Muhammad ﷺ par aur un ki aal-o-ashab aur un ki aulad-o-azwaaj aur"
             />
             <InterlinearRow
               ar="وَأَزْوَاجِهِ وَذُرِّيَّتِهِ وَأَهْلِ بَيْتِهِ وَأَصْهَارِهِ وَأَنْصَارِهِ"
-              ro="wa azwajihi wa dhurriyyatihi wa ahli baytihi wa asharihi wa ansarihi"
+              ro="un ki zurriyyat-o-ahl-e-bait aur un ke sasraliyon aur ansaar aur un ke pairawon"
             />
             <InterlinearRow
               ar="وَأَشْيَاعِهِ وَمُحِبِّيهِ وَأُمَّتِهِ وَعَلَيْنَا مَعَهُمْ أَجْمَعِينَ"
-              ro="wa ashya'ihi wa muhibbeehi wa ummatihi wa 'alayna ma'ahum ajma'een,"
+              ro="aur muhabbat rakhne walon aur un ki ummat par aur un ke sath hum par rehmat nazil farma,"
             />
             <InterlinearRow
               ar="يَا أَرْحَمَ الرَّاحِمِينَ"
-              ro="ya Arhamar-Rahimeen."
+              ro="ae Arham-ur-Rahimeen."
             />
           </div>
         </PageContainer>
 
-        {/* ================= PAGE 47 (Book Page 47): HIZB 1 (MONDAY) ================= */}
+        {/* ================= PAGE 47 ================= */}
         <PageContainer pageNum="47" headerTitle="يَوْمُ الاِثْنَيْنِ / پِير" headerRo="Yaum al-Ithnayn (Monday)">
           <div className="flex-1 flex flex-col justify-around">
             <InterlinearRow
-              ar="اَللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ عَدَدَ مَنْ صَلَّى عَلَيْهِ"
-              ro="Allahumma salli 'ala Muhammadin 'adada man salla 'alayh,"
+              ar="اَللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ عَدَدَ مَنْ صَلَّى عَلَيْهِ"
+              ro="Ilahi Syedna Muhammad ﷺ par un par durood bhejne walon ke baqadr rehmat nazil farma,"
             />
             <InterlinearRow
               ar="وَصَلِّ عَلَى مُحَمَّدٍ عَدَدَ مَنْ لَمْ يُصَلِّ عَلَيْهِ"
-              ro="wa salli 'ala Muhammadin 'adada mal-lam yusalli 'alayh,"
+              ro="aur un par rehmat nazil farma un sab ke baqadr jinhon ne un par durood nahi bheja,"
             />
             <InterlinearRow
               ar="وَصَلِّ عَلَى مُحَمَّدٍ كَمَا أَمَرْتَنَا بِالصَّلَاةِ عَلَيْهِ"
-              ro="wa salli 'ala Muhammadin kama amartana bis-salati 'alayh,"
+              ro="aur Syedna Muhammad ﷺ par rehmat nazil farma jaise Tu ne un par durood bhejne ka hamein hukm farmaya hai,"
             />
             <InterlinearRow
               ar="وَصَلِّ عَلَى مُحَمَّدٍ كَمَا تُحِبُّ أَنْ يُصَلَّى عَلَيْهِ"
-              ro="wa salli 'ala Muhammadin kama tuhibbu ay-yusalla 'alayh."
+              ro="aur Syedna Muhammad ﷺ par aise rehmat nazil farma jaise Tu un par rehmat ka bheja jaana pasand karta hai."
             />
             <InterlinearRow
-              ar="اَللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا أَمَرْتَنَا"
-              ro="Allahumma salli 'ala Muhammadin wa 'ala aali Muhammadin kama amartana"
+              ar="اَللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا أَمَرْتَنَا"
+              ro="Ilahi Syedna Muhammad ﷺ par aur aal-e-Syedna Muhammad ﷺ par itni rehmat nazil farma jitna keh Tu ne hamein hukm farmaya"
             />
             <InterlinearRow
               ar="أَنْ نُصَلِّيَ عَلَيْهِ"
-              ro="an nusalliya 'alayh."
+              ro="hai keh Aap par durood bhejein."
             />
             <InterlinearRow
-              ar="اَللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا هُوَ أَهْلُهُ"
-              ro="Allahumma salli 'ala Muhammadin wa 'ala aali Muhammadin kama huwa ahluh."
+              ar="اَللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا هُوَ أَهْلُهُ"
+              ro="Ilahi Syedna Muhammad ﷺ par aur aal-e-Syedna Muhammad ﷺ par rehmatein nazil farma jis rehmat ke woh laaiq hain."
             />
             <InterlinearRow
-              ar="اَللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا تُحِبُّ"
-              ro="Allahumma salli 'ala Muhammadin wa 'ala aali Muhammadin kama tuhibbu"
+              ar="اَللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ كَمَا تُحِبُّ"
+              ro="Ilahi Syedna Muhammad ﷺ par aur aal-e-Syedna Muhammad ﷺ par itni rehmatein nazil farma jitna Tujh ko un ke liye"
             />
             <InterlinearRow
               ar="وَتَرْضَاهُ لَهُ"
-              ro="wa tardahu lah."
+              ro="mehboob aur pasand aaye."
             />
           </div>
         </PageContainer>
 
-        {/* ================= PAGE 48 (Book Page 48): HIZB 1 (MONDAY) ================= */}
+        {/* ================= PAGE 48 ================= */}
         <PageContainer pageNum="48" headerTitle="يَوْمُ الاِثْنَيْنِ / پِير" headerRo="Yaum al-Ithnayn (Monday)">
           <div className="flex-1 flex flex-col justify-around">
             <InterlinearRow
-              ar="اَللَّهُمَّ يَا رَبَّ مُحَمَّدٍ وَآلِ مُحَمَّدٍ صَلِّ عَلَى مُحَمَّدٍ وَآلِ"
-              ro="Allahumma ya Rabba Muhammadin wa aali Muhammadin salli 'ala Muhammadin wa aali"
+              ar="اَللّٰهُمَّ يَا رَبَّ مُحَمَّدٍ وَآلِ مُحَمَّدٍ صَلِّ عَلَى مُحَمَّدٍ وَآلِ"
+              ro="Ae Allah ae Syedna Muhammad ﷺ ke aur aal-e-Syedna Muhammad ﷺ ke Rab, Syedna Muhammad ﷺ par aur"
             />
             <InterlinearRow
               ar="مُحَمَّدٍ وَأَعْطِ مُحَمَّدًا الدَّرَجَةَ وَ الْوَسِيلَةَ فِي الْجَنَّةِ"
-              ro="Muhammadin wa a'ti Muhammadanid-darajata wal-waseelata fil-Jannah."
+              ro="aal-e-Syedna Muhammad ﷺ par rehmatein nazil farma aur Syedna Muhammad ﷺ ko darja aur jannat mein maqam-e-waseela ata farma."
             />
             <InterlinearRow
-              ar="اَللَّهُمَّ يَا رَبَّ مُحَمَّدٍ وَآلِ مُحَمَّدٍ اجْزِ مُحَمَّدًا صَلَّى اللهُ"
-              ro="Allahumma ya Rabba Muhammadin wa aali Muhammadin ijzi Muhammadan Sallallahu"
+              ar="اَللّٰهُمَّ يَا رَبَّ مُحَمَّدٍ وَآلِ مُحَمَّدٍ اجْزِ مُحَمَّدًا صَلَّى اللهُ"
+              ro="Ae Allah ae Syedna Muhammad ﷺ aur aal-e-Syedna Muhammad ﷺ ke Rab, Syedna Muhammad ﷺ ko woh sila ata farma"
             />
             <InterlinearRow
               ar="عَلَيْهِ وَسَلَّمَ مَا هُوَ أَهْلُهُ"
-              ro="'Alayhi Wa Sallama ma huwa ahluh."
+              ro="jis ke woh laaiq hain."
             />
             <InterlinearRow
-              ar="اَللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ وَعَلَى"
-              ro="Allahumma salli 'ala Muhammadin wa 'ala aali Muhammadin wa 'ala"
+              ar="اَللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ وَعَلَى"
+              ro="Ilahi Syedna Muhammad ﷺ par aur aal-e-Syedna Muhammad ﷺ par aur un ke ahl-e-bait par"
             />
             <InterlinearRow
               ar="أَهْلِ بَيْتِهِ"
-              ro="ahli baytih."
+              ro="rehmatein nazil farma."
             />
             <InterlinearRow
-              ar="اَللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ حَتَّى لَا يَبْقَى"
-              ro="Allahumma salli 'ala Muhammadin wa 'ala aali Muhammadin hatta la yabqa"
+              ar="اَللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ حَتَّى لَا يَبْقَى"
+              ro="Ilahi Syedna Muhammad ﷺ par aur aal-e-Syedna Muhammad ﷺ par rehmatein nazil farma yahan tak keh rehmat mein se"
             />
             <InterlinearRow
               ar="مِنَ الصَّلَاةِ شَيْءٌ وَارْحَمْ مُحَمَّدًا وَآلَ مُحَمَّدٍ حَتَّى"
-              ro="minas-salati shay'un, warham Muhammadan wa aala Muhammadin hatta"
+              ro="kuch na bache aur Syedna Muhammad ﷺ par aur aal-e-Syedna Muhammad ﷺ par reham farma yahan tak keh reham mein se kuch"
             />
             <InterlinearRow
               ar="لَا يَبْقَى مِنَ الرَّحْمَةِ شَيْءٌ وَبَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ"
-              ro="la yabqa minar-rahmati shay'un, wa barik 'ala Muhammadin wa 'ala aali"
+              ro="baqi na rahe aur Syedna Muhammad ﷺ par aur aal-e-Syedna Muhammad ﷺ par barkatein nazil farma yahan tak keh"
             />
           </div>
         </PageContainer>
 
-        {/* ================= PAGE 49 (Book Page 49): HIZB 1 (MONDAY) ================= */}
+        {/* ================= PAGE 49 ================= */}
         <PageContainer pageNum="49" headerTitle="يَوْمُ الاِثْنَيْنِ / پِير" headerRo="Yaum al-Ithnayn (Monday)">
           <div className="flex-1 flex flex-col justify-around">
             <InterlinearRow
               ar="مُحَمَّدٍ حَتَّى لَا يَبْقَى مِنَ الْبَرَكَةِ شَيْءٌ وَسَلِّمْ عَلَى"
-              ro="Muhammadin hatta la yabqa minal-barakati shay'un, wa sallim 'ala"
+              ro="barkat mein se kuch baqi na rahe aur Syedna Muhammad ﷺ par aur aal-e-Syedna Muhammad ﷺ par"
             />
             <InterlinearRow
               ar="مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ حَتَّى لَا يَبْقَى مِنَ السَّلَامِ شَيْءٌ"
-              ro="Muhammadin wa 'ala aali Muhammadin hatta la yabqa minas-salami shay'un."
+              ro="salam bhej yahan tak keh salam mein se kuch baqi na rahe."
             />
             <InterlinearRow
-              ar="اَللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ فِي الْأَوَّلِينَ وَصَلِّ عَلَى مُحَمَّدٍ"
-              ro="Allahumma salli 'ala Muhammadin fil-awwaleena wa salli 'ala Muhammadin"
+              ar="اَللّٰهُمَّ صَلِّ عَلَى مُحَمَّدٍ فِي الْأَوَّلِينَ وَصَلِّ عَلَى مُحَمَّدٍ"
+              ro="Ilahi Syedna Muhammad ﷺ par rehmatein nazil farma pehle logon mein aur Syedna Muhammad ﷺ par rehmatein nazil farma"
             />
             <InterlinearRow
               ar="فِي الْآخِرِينَ وَصَلِّ عَلَى مُحَمَّدٍ فِي النَّبِيِّينَ وَصَلِّ عَلَى"
-              ro="fil-akhireena wa salli 'ala Muhammadin fin-nabiyyeena wa salli 'ala"
+              ro="pichhle logon mein aur Syedna Muhammad ﷺ par rehmatein nazil farma nabiyon mein aur Syedna Muhammad ﷺ par rehmatein nazil farma"
             />
             <InterlinearRow
               ar="مُحَمَّدٍ فِي الْمُرْسَلِينَ وَصَلِّ عَلَى مُحَمَّدٍ فِي الْمَلَإِ"
-              ro="Muhammadin fil-mursaleena wa salli 'ala Muhammadin fil-mala'il-"
+              ro="rehmatein nazil farma paighambaron mein aur Syedna Muhammad ﷺ par rehmatein nazil farma"
             />
             <InterlinearRow
               ar="الْأَعْلَى إِلَى يَوْمِ الدِّينِ"
-              ro="a'la ila yawmid-deen."
+              ro="mala-e-aala mein ta roz-e-jaza."
             />
             <InterlinearRow
-              ar="اَللَّهُمَّ أَعْطِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ وَالشَّرَفَ"
-              ro="Allahumma a'ti Muhammadanil-waseelata wal-fadeelata wash-sharafa"
+              ar="اَللّٰهُمَّ أَعْطِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ وَالشَّرَفَ"
+              ro="Ilahi Syedna Muhammad ﷺ ko waseela aur fazeelat aur sharaf aur bara"
             />
             <InterlinearRow
               ar="وَالدَّرَجَةَ الْكَبِيرَةَ"
-              ro="wad-darajatal-kabeerah."
+              ro="darja ata farma."
             />
             <InterlinearRow
-              ar="اَللَّهُمَّ إِنِّي آمَنْتُ بِمُحَمَّدٍ وَلَمْ أَرَهُ فَلَا تَحْرِمْنِي فِي"
-              ro="Allahumma inni aamantu bi-Muhammadin wa lam arahu fala tahrimni fee"
+              ar="اَللّٰهُمَّ إِنِّي آمَنْتُ بِمُحَمَّدٍ وَلَمْ أَرَهُ فَلَا تَحْرِمْنِي فِي"
+              ro="Ae Allah main Syedna Muhammad ﷺ par iman laya aur main ne un ko dekha nahi lihaza mujhe jannat mein"
             />
           </div>
         </PageContainer>
@@ -438,7 +437,6 @@ export default function Part5() {
   );
 }
 
-// Reusable Page Frame Component
 function PageContainer({ children, pageNum, headerTitle, headerRo }) {
   return (
     <article className="w-full max-w-2xl min-h-[860px] bg-[#fffdfa] shadow-2xl rounded-sm p-4 sm:p-6 flex flex-col justify-between border-2 border-stone-800">
